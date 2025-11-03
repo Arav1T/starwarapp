@@ -1,5 +1,6 @@
 # Star Wars Character Explorer
-A small React + Tailwind + Aceternity UI app that lists Star Wars characters from SWAPI. Includes mock auth, pagination, modal details, search, and a simple test.
+A lightweight React application built with Tailwind CSS and Aceternity UI that displays Star Wars characters from the SWAPI. The project includes mock authentication, search functionality, pagination, modal-based character details, and a basic test setup.
+Additionally, it features an Infinite Scroll route implemented using the IntersectionObserver API to seamlessly load more characters via paginated requests as the user scrolls.
 
 ## Setup
 1. Install dependencies:
